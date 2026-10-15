@@ -1,8 +1,16 @@
+:root {
+    --rusty-red: #d52941;
+    --claret: #990d35;
+    --jasmine: #fcd581;
+    --peach: #fee7b5;
+    --cosmic-latte: #fff8e8;
+}
+
 * { box-sizing: border-box; }
 
 html {
-    background-color: pink;
-    color: #d52941; 
+    background-color: rgb(255, 208, 215);
+    color: var(--rusty-red); 
     font-family: Helvetica, Arial, sans-serif;
     font-size: 14px;
     line-height: 1.5;
@@ -10,6 +18,7 @@ html {
 
 a {
     text-decoration: none;
+    color: var(--claret);
 }
 
 #everything {
@@ -18,7 +27,7 @@ a {
     gap: 20px;
     width: 928px;
     max-width: 100%;
-    border: 1px solid #990d35;
+    border: 1px solid var(--claret);
     border-radius: 2px;
     margin: 24px auto;
     padding: 24px
@@ -44,24 +53,38 @@ a {
     text-align: center;
     font-size: 24px;
     font-weight: lighter;
-    color: #990d35;
+    color: var(--claret);
 }
 
 #sidebar-title a {
-    color: #990d35;
+    color: var(--claret);
 }
 
 #sidebar-blurb {
     margin: 0;
     text-align: center;
     font-size: 12px;
-    color: #990d35;
+    color: var(--claret);
 }
 
 .sidebar-navcard-container {
     margin: 1em auto;
 }
 
+.sidebar-navcard-title {
+    margin: auto 0;
+    border-radius: 3px;
+    padding-left: 2px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.sidebar-navcard {
+    padding: 2px 8px;
+    border: 1px solid var(--claret);
+    margin: 0 0 15px;
+    background-color: var(--peach);
+}
 
 #main {
     grid-area: main;
@@ -72,7 +95,10 @@ footer {
     padding: 24px;
 }
 
-#sprite {
+#sprite img {
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    max-width: 50%;
     filter: drop-shadow(0px 1px 3px gray);
-    margin: 24px;
 }
